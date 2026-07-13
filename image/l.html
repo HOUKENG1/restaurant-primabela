@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+    <!-- Texte sur une ligne -->
+     <label for="name">nom :</label>
+<input type="text" name="prenom" placeholder="Votre prénom">
+
+<!-- Email (validation automatique) -->
+
+<input type="email" name="email" placeholder="exemple@email.com">
+
+<!-- Téléphone -->
+ <label for="number">TEL :</label>
+<input type="tel" name="telephone" placeholder="06 12 34 56 78" required>
+
+<!-- Mot de passe (caractères masqués) -->
+<input type="password" name="motdepasse">
+
+<!-- Nombre avec flèches +/- -->
+
+<input type="number" name="age" min="0" max="120" step="1">
+
+<!-- Recherche (avec bouton × pour effacer) -->
+<input type="search" name="recherche" placeholder="Rechercher...">
+
+<!-- URL (validation automatique) -->
+<input type="url" name="siteweb" placeholder="https://...">
+
+<!-- Date (calendrier natif) -->
+<input type="date" name="naissance">
+
+<!-- Heure -->
+<input type="time" name="heure">
+
+<!-- Couleur (sélecteur de couleur) -->
+<input type="color" name="couleur_fond" value="#ff0000">
+
+<!-- Curseur -->
+<input type="range" name="volume" min="0" max="100" value="50">
+
+<!-- Fichier (upload) -->
+ 
+<input type="submit" name="document">
+<input type="reset" value="SUPRIME"><br><br><br><br><br><br>
+<!---nom-->
+     <label for="name">nom :</label>
+<input type="text" name="prenom" placeholder="Votre prénom" required><br><br>
+<!-- Téléphone -->
+ <label for="number">TEL :</label>
+<input type="tel" name="telephone" placeholder="06 12 34 56 78" required>
+<br><br>
+<button type="submit">validation</button>
+    </form>
+</body>
+</html>
